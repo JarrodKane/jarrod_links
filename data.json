@@ -1,11 +1,24 @@
 {
   "name": "Jarrod Kane",
   "avatar": "jarrod",
-  "tagline": "Comedian and Producer",
-  "bio": "Yo, I'm Jarrod, a Melbourne based comedian and producer. Check me out on the socials.",
+  "tagline": "Comedian & Producer",
+  "shows": [
+    {
+      "title": "Atlas Emporium",
+      "subtitle": "Work in progress with Jarrod and Jordan",
+      "date": "2027-02-08",
+      "time": "6:30 PM - 7:30 PM",
+      "price": "$5.89 - $12.15",
+      "venue": "The Melbourne Comedy Club",
+      "mapHref": "https://www.google.com/maps/place/Melbourne+Comedy+Club/@-37.8175356,144.9611708,17z/data=!3m1!4b1!4m6!3m5!1s0x6ad643c7fc8a02d3:0xb3917ff5ad3b7691!8m2!3d-37.8175399!4d144.9637457!16s%2Fg%2F11nvjq73m2",
+      "href": "https://jarrodandjordannew.eventbrite.com.au"
+    }
+  ],
   "projects": [
     {
       "title": "The Melbourne Comedy Club",
+      "nav": "Comedy Club",
+      "id": "comedy-club",
       "role": "Founder",
       "description": "Live stand up comedy with multiple shows every week. Great comics, a cool underground room. Check the website to see what's on and grab a ticket.",
       "links": [
@@ -23,6 +36,8 @@
     },
     {
       "title": "The Mic List",
+      "nav": "The Mic List",
+      "id": "mic-list",
       "role": "Creator",
       "description": "I made The Mic List to help comedians find rooms and spaces to perform in.",
       "links": [
@@ -60,5 +75,14 @@
       "href": "https://www.instagram.com/jarrod_kane/",
       "icon": "onlyfans"
     }
-  ]
+  ],
+  "about": {
+    "title": "About Jarrod",
+    "image": "/P1020650.jpg",
+    "imageAlt": "Jarrod Kane performing stand-up at the Melbourne Comedy Club",
+    "paragraphs": [
+      "Melbourne comedian who dabbled in MMA, realised he was terrible at it, and pivoted to stand-up. So far he’s only crippled himself mentally, not physically. Progress.",
+      "You can find him at the Melbourne Comedy Club working his material day in and day out. When he’s not on stage, he’s prepping for a new show or event to run."
+    ]
+  }
 }
